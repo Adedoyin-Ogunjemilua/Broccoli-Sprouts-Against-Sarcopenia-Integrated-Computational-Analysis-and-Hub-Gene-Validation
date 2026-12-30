@@ -1,0 +1,2 @@
+# Broccoli-Sprouts-Against-Sarcopenia-Integrated-Computational-Analysis-and-Hub-Gene-Validation
+R pipeline testing candidate sarcopenia hub genes (AKT1, TNF, STAT3, NFKB1 and others) in old vs young human skeletal muscle using NCBI GEO data: limma differential expression, boxplots and ROC/AUC analysis. Part of an integrated computational study exploring broccoli sprouts against age-related muscle loss
